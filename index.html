@@ -1,16 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Melting Smiley Stacker</title>
     <link rel="stylesheet" href="style.css">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
+    <script src="/socket.io/socket.io.js"></script>
 </head>
+
 <body>
     <div id="game-container">
         <canvas id="world"></canvas>
         <div id="ui-layer">
+            <div id="status-message" class="hidden">Waiting for opponent...</div>
             <div id="score-board">
                 <div class="player-score p1 active">Player 1</div>
                 <div class="player-score p2">Player 2</div>
@@ -24,4 +28,5 @@
     </div>
     <script src="script.js"></script>
 </body>
+
 </html>
